@@ -3,7 +3,7 @@
 With [uv](https://docs.astral.sh/uv/) installed, you can run this notebook with
 
 ```sh
-uv run jupyter lab
+uv run --with jupyter jupyter lab
 ```
 
 Stephen Cook
